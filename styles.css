@@ -1,0 +1,4 @@
+/* Hides the top "carousel" area */
+shreddit-gallery-carousel {
+  display: none !important;
+}

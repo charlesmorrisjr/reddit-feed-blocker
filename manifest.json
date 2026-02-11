@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Reddit Carousel Blocker",
+  "version": "1.0",
+  "description": "Blocks the trending carousel on Reddit.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.reddit.com/*"
+      ],
+      "css": [
+        "styles.css"
+      ]
+    }
+  ]
+}
